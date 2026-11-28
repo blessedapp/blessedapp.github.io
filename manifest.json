@@ -1,7 +1,7 @@
 {
-  "name": "Bless Play",
-  "short_name": "Bless Play",
-  "description": "Filmes, séries e documentários no Bless Play.",
+  "name": "it’s tv",
+  "short_name": "it’s tv",
+  "description": "Filmes, séries e documentários no it’s tv.",
   "lang": "pt-BR",
   "id": "./",
   "related_applications": [
@@ -15,23 +15,23 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#18100f",
+  "theme_color": "#18100f",
   "icons": [
     {
-      "src": "img/icon-192.png?v=sunset-20261120",
+      "src": "img/bless-play/its-brand/icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "img/icon-512.png?v=sunset-20261120",
+      "src": "img/bless-play/its-brand/icon-512.webp",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/webp"
     },
     {
-      "src": "img/icon-maskable-512.png?v=sunset-20261120",
+      "src": "img/bless-play/its-brand/icon-512.webp",
       "sizes": "512x512",
-      "type": "image/png",
+      "type": "image/webp",
       "purpose": "maskable"
     }
   ]
