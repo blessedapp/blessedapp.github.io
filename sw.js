@@ -1,6 +1,6 @@
 // Bless Play: cache apenas do streaming, sem mídias da antiga rede social.
-const CACHE="bless-stream-its-tv-20261128";
-const FILES=["./","index.html","manifest.json","img/vendor/supabase.js","img/bless/avatares-20261030.png","img/bless/avatares-extra-20261030.png","img/bless-play/fonts/Inter.woff2","img/bless-play/fonts/Bodoni.woff2","img/bless-play/its-brand/background.webp","img/bless-play/its-brand/icon.webp","img/bless-play/its-brand/icon-192.png","img/bless-play/its-brand/icon-512.webp"];
+const CACHE="bless-stream-its-tv-instalado-20261128";
+const FILES=["./","index.html","manifest.json","img/vendor/supabase.js","img/bless/avatares-20261030.png","img/bless/avatares-extra-20261030.png","img/bless-play/fonts/Inter.woff2","img/bless-play/fonts/Bodoni.woff2","img/bless-play/its-brand/background.webp","img/bless-play/its-brand/icon.webp","img/bless-play/its-brand/icon-192.png","img/bless-play/its-brand/icon-512.webp","img/bless-play/its-brand/its-tv-instalado-180.png","img/bless-play/its-brand/its-tv-instalado-192.png","img/bless-play/its-brand/its-tv-instalado-512.webp"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE&&/^(cifra-campo-|bless-stream-|blessed-biblia-|blessed-story-luts-|blessed-fotos-)/.test(k)).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 // Downloads do próprio usuário: cache separado das atualizações do aplicativo.
